@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles can be added here if needed */
+body {
+    @apply font-sans antialiased;
+}
